@@ -2,7 +2,7 @@
 
 # Konstantine Vashalomidze
 
-Java and Spring Boot developer. I build backend systems and workflow automation that hold up under real production load.
+Java engineer at Magticom. I build Camunda workflows and Spring Boot microservices used across 25+ departments.
 
 <a href="2e4ed7b1-0f28-427c-9ddf-3eac4f8c45f7.gif">
   <img src="2e4ed7b1-0f28-427c-9ddf-3eac4f8c45f7.gif" alt="Video Preview" width="600" style="border-radius: 12px; box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15); margin-bottom: 16px;">
